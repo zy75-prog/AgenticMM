@@ -15,12 +15,12 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 - [AgenticMM.pdf](AgenticMM.pdf) contains an introduction and the architecture and execution protocol (Sections II and III).
 - [AgenticMM.tex](AgenticMM.tex) is the LaTeX source.
 - [figures/](figures/) contains the architecture diagram.
-- [Markdown skills](skills/agenticmm-coordinator/SKILL.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
+- [Markdown skills](skills/README.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
 
 ## How to use
 
 1. Open a new Codex chat and choose how to provide the AgenticMM instructions.
-   - **Markdown skills.** Open this repository in Codex and ask it to start with the [coordinator skill](skills/agenticmm-coordinator/SKILL.md). Keep the `skills/` directory together so the skills can link to one another.
+   - **Markdown skills.** Open this repository in Codex and give the agent the [Markdown skills page](skills/README.md) as its starting point. Keep the `skills/` directory together so the skills can link to one another.
    - **PDF.** Attach [AgenticMM.pdf](AgenticMM.pdf).
 2. Supply the MatterSkills for your workflow, such as [DefectSkills](https://github.com/zy75-prog/DefectSkills) for VASP-based point-defect calculations.
 3. Send a request like this, replacing the bracketed text.
