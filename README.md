@@ -12,10 +12,10 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 
 ## Repository contents
 
+- [Markdown skills](skills/README.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
 - [AgenticMM.pdf](AgenticMM.pdf) contains an introduction and the architecture and execution protocol (Sections II and III).
 - [AgenticMM.tex](AgenticMM.tex) is the LaTeX source.
 - [figures/](figures/) contains the architecture diagram.
-- [Markdown skills](skills/README.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
 
 ## How to use
 
