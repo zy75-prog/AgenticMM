@@ -4,6 +4,8 @@
   <img src="figures/agenticmm_logo.png" alt="AgenticMM logo" width="380">
 </p>
 
+<div align="justify">
+
 AgenticMM is a material-centered multi-agent architecture for scalable first-principles materials modeling. One persistent agent owns each material's workflow and scientific state, and one coordinator manages shared computing resources, communication, and campaign progress. Externally supplied MatterSkills define the scientific workflows.
 
 <img src="figures/figure_1.png" alt="AgenticMM architecture" width="92%">
@@ -37,3 +39,5 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 ## License
 
 The documentation and architecture figure in this repository are licensed under CC BY 4.0. See [LICENSE.md](LICENSE.md) for the scope and attribution.
+
+</div>
