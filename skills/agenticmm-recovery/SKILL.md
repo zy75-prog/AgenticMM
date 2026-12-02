@@ -7,6 +7,10 @@ description: Reconcile AgenticMM state after an interruption, uncertain external
 
 These rules are mandatory when recovering a coordinator or material-agent role. Obtain exclusive ownership of the role and verify that any previous instance can no longer act before updating records or issuing external actions. If ownership or required access is unresolved, pause the affected role and report the blocker.
 
+## Coordinator ownership
+
+Use runtime-enforced exclusive ownership or a shared atomic lock or lease keyed by campaign ID in the approved campaign state location. A shared lock or lease must be atomic across all authorized hosts. On takeover, acquire ownership after a verified release, recorded handoff, or lease expiration under the enforced ownership rules. The guarded interface must reject actions from previous owners when committing campaign-state writes, resource grants, and other state-changing coordinator actions. If the interface uses ownership tokens, issue a fresh token bound to the acquiring instance and reject stale tokens at each state change. Route all such actions through the guarded interface. If the previous instance can still act, pause coordinator actions and report the blocker. Reconcile outstanding intents and resource grants before issuing new actions, while preserving active material jobs.
+
 ## Record external actions
 
 Use manifests for confirmed setup, ledgers for current execution state, and append-only event logs for transitions. Preserve authoritative state across interruptions so the same logical role can resume or be reassigned.
