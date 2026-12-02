@@ -9,6 +9,8 @@ These rules are mandatory when recovering a coordinator or material-agent role. 
 
 ## Record external actions
 
+Use manifests for confirmed setup, ledgers for current execution state, and append-only event logs for transitions. Preserve authoritative state across interruptions so the same logical role can resume or be reassigned.
+
 Before a state-changing external action, append an intent event to the acting role's append-only log. Include a stable event identifier, the planned action, and applicable task and attempt identifiers, input and configuration hashes, working directory, and expected artifacts. After its outcome is known, append a corresponding outcome event recording success or failure, any applicable scheduler identifier, and the resulting state. Keep agent activity records separate from scheduler and calculation outcomes.
 
 ## Reconcile before resuming

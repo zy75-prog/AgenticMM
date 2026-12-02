@@ -9,3 +9,7 @@ Each agent must follow the rules for its assigned role. If an agent cannot enfor
 | [Coordinator](agenticmm-coordinator/SKILL.md) | Set up or resume a campaign, verify one persistent agent per material, and coordinate shared resources. |
 | [Material agent](agenticmm-material-agent/SKILL.md) | Follow the supplied MatterSkills for one assigned material. The coordinator provides this skill to each material agent. |
 | [Recovery](agenticmm-recovery/SKILL.md) | Reconcile the affected role’s records after an interruption or handoff before resuming work. |
+
+## DefectSkills example
+
+Supply a pinned DefectSkills release and start its material workflow from the workflow graph. Follow that release for the calculation directories and VASP pre-submission checks. At the postprocessing handoff, route the decision on optional scientific validation through the coordinator and record the researcher's choice. If the researcher declines it, record it as skipped and follow the approved scope for thermodynamics and backup. AgenticMM's completion rule still requires a final reliability assessment.
