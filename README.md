@@ -15,20 +15,20 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 - [AgenticMM.pdf](AgenticMM.pdf) contains an introduction and the architecture and execution protocol (Sections II and III).
 - [AgenticMM.tex](AgenticMM.tex) is the LaTeX source.
 - [figures/](figures/) contains the architecture diagram.
-- [Markdown skills](skills/agenticmm/SKILL.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
+- [Markdown skills](skills/agenticmm-coordinator/SKILL.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
 
 ## How to use
 
-1. Open a new Codex chat.
-2. Attach [AgenticMM.pdf](AgenticMM.pdf) and the MatterSkills for your workflow, such as [DefectSkills.pdf](https://github.com/zy75-prog/DefectSkills/blob/main/DefectSkills.pdf) for VASP-based point-defect calculations.
+1. Open a new Codex chat and choose how to provide the AgenticMM instructions.
+   - **Markdown skills.** Open this repository in Codex and ask it to start with the [coordinator skill](skills/agenticmm-coordinator/SKILL.md). Keep the `skills/` directory together so the skills can link to one another.
+   - **PDF.** Attach [AgenticMM.pdf](AgenticMM.pdf).
+2. Supply the MatterSkills for your workflow, such as [DefectSkills](https://github.com/zy75-prog/DefectSkills) for VASP-based point-defect calculations.
 3. Send a request like this, replacing the bracketed text.
 
    > I want to study [property or scientific question] for [list of materials], using the AgenticMM architecture to implement the supplied MatterSkills. Set up one coordinator agent and one distinct material agent per material.
 
 4. Answer the coordinator’s setup questions to specify the authorized computing environment, working directory, and any material-specific requirements.
-5. Follow the readiness checks in Section III. Approve the campaign setup and verify the recorded agent assignments before authorizing calculations.
-
-For the Markdown version, open this repository in Codex and ask it to start with [the AgenticMM coordinator skill](skills/agenticmm/SKILL.md). Supply the MatterSkills for your study and the same campaign request. Keep the `skills/` directory together so the coordinator, material-agent, and recovery instructions can link to one another.
+5. Approve the campaign setup. Verify the readiness checks and recorded agent assignments before authorizing calculations.
 
 ## License
 

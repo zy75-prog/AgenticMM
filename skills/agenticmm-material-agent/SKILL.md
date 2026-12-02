@@ -1,5 +1,5 @@
 ---
-name: agenticmm-material
+name: agenticmm-material-agent
 description: Run the complete MatterSkills workflow for one assigned material as its persistent AgenticMM owner, including task readiness, validated submission, and material completion.
 ---
 
