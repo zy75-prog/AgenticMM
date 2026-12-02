@@ -6,7 +6,7 @@
 
 <div align="justify">
 
-AgenticMM is a material-centered multi-agent architecture for scalable first-principles materials modeling. One persistent agent owns each material's workflow and scientific state, and one coordinator manages shared computing resources, communication, and campaign progress. Externally supplied MatterSkills define the scientific workflows.
+AgenticMM (Agentic Materials Modeling) is a material-centered multi-agent architecture for scalable first-principles materials modeling. One persistent agent owns each material's workflow and scientific state, and one coordinator manages shared computing resources, communication, and campaign progress. Externally supplied MatterSkills define the scientific workflows.
 
 <img src="figures/figure_1.png" alt="AgenticMM architecture" width="92%">
 
