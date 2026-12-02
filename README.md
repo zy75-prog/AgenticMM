@@ -15,6 +15,7 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 - [AgenticMM.pdf](AgenticMM.pdf) contains an introduction and the architecture and execution protocol (Sections II and III).
 - [AgenticMM.tex](AgenticMM.tex) is the LaTeX source.
 - [figures/](figures/) contains the architecture diagram.
+- [Markdown skills](skills/agenticmm/SKILL.md) provide the coordinator, material-agent, and recovery instructions derived from Sections II and III.
 
 ## How to use
 
@@ -26,6 +27,8 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 
 4. Answer the coordinator’s setup questions to specify the authorized computing environment, working directory, and any material-specific requirements.
 5. Follow the readiness checks in Section III. Approve the campaign setup and verify the recorded agent assignments before authorizing calculations.
+
+For the Markdown version, open this repository in Codex and ask it to start with [the AgenticMM coordinator skill](skills/agenticmm/SKILL.md). Supply the MatterSkills for your study and the same campaign request. Keep the `skills/` directory together so the coordinator, material-agent, and recovery instructions can link to one another.
 
 ## License
 
