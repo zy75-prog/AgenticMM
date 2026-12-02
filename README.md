@@ -25,7 +25,7 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 2. Supply the MatterSkills for your workflow, such as [DefectSkills](https://github.com/zy75-prog/DefectSkills) for VASP-based point-defect calculations.
 3. Send a request like this, replacing the bracketed text.
 
-   > I want to study [property or scientific question] for [list of materials], using the AgenticMM architecture to implement the supplied MatterSkills. Set up one coordinator agent and one distinct material agent per material.
+   > I want to study [property or scientific question] for [list of materials], using the AgenticMM architecture to implement the supplied MatterSkills.
 
 4. Answer the coordinator’s setup questions to specify the authorized computing environment, working directory, and any material-specific requirements.
 5. Approve the campaign setup. Verify the readiness checks and recorded agent assignments before authorizing calculations.
