@@ -19,8 +19,8 @@ Paper: [https://arxiv.org/abs/2611.29248](https://arxiv.org/abs/2611.29248)
 
 ## How to use
 
-1. Open a new Codex chat and choose how to provide the AgenticMM instructions.
-   - **Markdown skills.** Open this repository in Codex and give the agent the [Markdown skills page](skills/README.md) as its starting point. Keep the `skills/` directory together so the skills can link to one another.
+1. Open a new agent session, such as a Codex chat, and choose how to provide the AgenticMM instructions.
+   - **Markdown skills.** Make this repository available to the agent and give it the [Markdown skills page](skills/README.md) as its starting point. Keep the `skills/` directory together so the skills can link to one another.
    - **PDF.** Attach [AgenticMM.pdf](AgenticMM.pdf).
 2. Supply the MatterSkills for your workflow, such as [DefectSkills](https://github.com/zy75-prog/DefectSkills) for VASP-based point-defect calculations.
 3. Send a request like this, replacing the bracketed text.
